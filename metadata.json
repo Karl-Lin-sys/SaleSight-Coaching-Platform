@@ -1,0 +1,6 @@
+{
+  "name": "SaleSight Coaching Platform",
+  "description": "AI-powered sales coaching intelligence. Upload audio to get diarized transcripts, engagement analytics, and personalized coaching feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["audio_analysis"]
+}
